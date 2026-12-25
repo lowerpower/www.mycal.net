@@ -1155,6 +1155,26 @@
     "canonicalUrl": "https://www.mycal.net/terms/digital-preservation-as-resistance/"
   },
   {
+    "slug": "disappearing-customer",
+    "name": "The Disappearing Customer",
+    "date": "December 2026",
+    "description": "A customer who leaves a product not for a competitor but because they no longer need the category, having used AI to build a private replacement for only the parts they use. The replacement has to satisfy one customer, so it needs no sales, support, or roadmap, and the vendor is left with no competing company to acquire, no price to match, and no sales force to contend with. The customer just disappears.",
+    "links": [
+      {
+        "url": "https://blog.mycal.net/i-was-just-trying-to-fix-a-damn-snare-drum/",
+        "label": "I Was Just Trying to Fix a Damn Snare Drum"
+      }
+    ],
+    "sameAs": [],
+    "aliases": [],
+    "related": [
+      "substrate-war",
+      "infrastructure-advantage"
+    ],
+    "termId": "urn:uuid:d351a7ff-5ade-49d6-8648-4ef298c12951",
+    "canonicalUrl": "https://www.mycal.net/terms/disappearing-customer/"
+  },
+  {
     "slug": "discernment-as-creative-superpower",
     "name": "Discernment as Creative Superpower",
     "date": "2025",
