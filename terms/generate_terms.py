@@ -345,6 +345,7 @@ def build_jsonld(terms: List[dict]) -> str:
             "@type": "DefinedTermSet",
             "@id": f"{CANONICAL_BASE_URL}#mycal-concepts",
             "name": "Mycal Terms",
+            "alternateName": "Mycal Conceptual Framework",
             "description": "Original terms and conceptual frameworks coined by Mike Johnson (Mycal), spanning cronofuturist philosophy, AI infrastructure, the Substrate War, evaluation methodology, and temporal methodology.",
             "url": CANONICAL_BASE_URL,
             "creator": {"@id": "https://blog.mycal.net/about/#mycal"},
