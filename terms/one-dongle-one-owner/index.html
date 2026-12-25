@@ -117,7 +117,7 @@
         "@id": "https://www.mycal.net/#website"
       },
       "mainEntity": {
-        "@id": "https://www.mycal.net/terms/#one-dongle-one-owner"
+        "@id": "https://www.mycal.net/terms/one-dongle-one-owner/"
       },
       "author": {
         "@id": "https://blog.mycal.net/about/#mycal"
@@ -130,12 +130,12 @@
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://www.mycal.net/terms/#one-dongle-one-owner",
+      "@id": "https://www.mycal.net/terms/one-dongle-one-owner/",
       "name": "One Dongle, One Owner",
       "termCode": "one-dongle-one-owner",
       "description": "A design rule for shared radio hardware: an RTL-SDR dongle is a USB device that only one process can claim, so exactly one program is allowed to open it and every consumer is served from that program's reads. Two rtl_433 instances on the same dongle both fail, intermittently; with one owner, a single RF read refreshes a local graph and feeds a public uploader, and a non-blocking lock enforces the rule at runtime.",
       "inDefinedTermSet": {
-        "@id": "https://www.mycal.net/terms/#termset"
+        "@id": "https://www.mycal.net/terms/#mycal-concepts"
       },
       "url": "https://www.mycal.net/terms/one-dongle-one-owner/",
       "creator": {

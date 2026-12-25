@@ -82,7 +82,7 @@ The generated page includes full client-side search:
 |---|---|---|
 | Data file | `slug.json` | `substrate-war.json` |
 | HTML `id` | lowercase, hyphenated slug | `substrate-war` |
-| JSON-LD `@id` | `https://www.mycal.net/terms/#` + slug | `https://www.mycal.net/terms/#substrate-war` |
+| JSON-LD `@id` | `https://www.mycal.net/terms/` + slug + `/` | `https://www.mycal.net/terms/substrate-war/` |
 | JSON-LD `termCode` | same as slug | `substrate-war` |
 | Umami event | `term-` + slug + `-` + index | `term-substrate-war-0` |
 
@@ -94,7 +94,7 @@ The generated page includes full client-side search:
 - **AnchorID:** `https://anchorid.net/resolve/4ff7ed97-b78f-4ae6-9011-5af714ee241c`
 - **Publisher:** Mycal Labs (`https://blog.mycal.net/#publisher`)
 - **Analytics:** Umami — `data-umami-event` on all links
-- **DefinedTermSet @id:** `https://www.mycal.net/terms/#termset`
+- **DefinedTermSet @id:** `https://www.mycal.net/terms/#mycal-concepts`
 
 ## Style Notes
 

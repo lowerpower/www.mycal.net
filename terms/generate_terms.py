@@ -234,11 +234,11 @@ def apply_machine_dates(node: dict, term: dict) -> None:
 def build_defined_term_node(term: dict) -> dict:
     node = {
         "@type": "DefinedTerm",
-        "@id": f"{CANONICAL_BASE_URL}#{term['slug']}",
+        "@id": canonical_term_url(term["slug"]),
         "name": term["name"],
         "termCode": term["slug"],
         "description": term["description"],
-        "inDefinedTermSet": {"@id": f"{CANONICAL_BASE_URL}#termset"},
+        "inDefinedTermSet": {"@id": f"{CANONICAL_BASE_URL}#mycal-concepts"},
         "url": canonical_term_url(term["slug"]),
         "creator": {"@id": "https://blog.mycal.net/about/#mycal"},
         "dateCreated": term["date"],
@@ -267,7 +267,7 @@ def build_defined_term_node(term: dict) -> dict:
     if term["sameAs"]:
         node["sameAs"] = term["sameAs"]
     if term["resolvedRelated"]:
-        node["related"] = [{"@id": f"{CANONICAL_BASE_URL}#{slug}"} for slug in term["resolvedRelated"]]
+        node["related"] = [{"@id": canonical_term_url(slug)} for slug in term["resolvedRelated"]]
 
     apply_machine_dates(node, term)
     return node
@@ -333,7 +333,7 @@ def build_jsonld(terms: List[dict]) -> str:
             "name": "Mycal Terms — A Lexicon of Original Concepts",
             "description": "Original terms and conceptual frameworks coined by Mike Johnson (Mycal), spanning cronofuturist philosophy, AI infrastructure, the Substrate War, and temporal methodology.",
             "isPartOf": {"@id": "https://www.mycal.net/#website"},
-            "about": {"@id": f"{CANONICAL_BASE_URL}#termset"},
+            "about": {"@id": f"{CANONICAL_BASE_URL}#mycal-concepts"},
             "author": {"@id": "https://blog.mycal.net/about/#mycal"},
             "publisher": {"@id": "https://blog.mycal.net/#publisher"},
             "dateCreated": "2026-02-22T00:00:00-08:00",
@@ -343,7 +343,7 @@ def build_jsonld(terms: List[dict]) -> str:
         },
         {
             "@type": "DefinedTermSet",
-            "@id": f"{CANONICAL_BASE_URL}#termset",
+            "@id": f"{CANONICAL_BASE_URL}#mycal-concepts",
             "name": "Mycal Terms",
             "description": "Original terms and conceptual frameworks coined by Mike Johnson (Mycal), spanning cronofuturist philosophy, AI infrastructure, the Substrate War, evaluation methodology, and temporal methodology.",
             "url": CANONICAL_BASE_URL,
@@ -351,7 +351,7 @@ def build_jsonld(terms: List[dict]) -> str:
             "publisher": {"@id": "https://blog.mycal.net/#publisher"},
             "inLanguage": "en-US",
             "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "hasDefinedTerm": [{"@id": f"{CANONICAL_BASE_URL}#{t['slug']}"} for t in terms],
+            "hasDefinedTerm": [{"@id": canonical_term_url(t["slug"])} for t in terms],
         },
         ]
     )
@@ -743,7 +743,7 @@ def build_term_page_jsonld(term: dict) -> str:
             "name": f"{term['name']} — Mycal Terms",
             "description": short_description(term["description"], 200),
             "isPartOf": {"@id": "https://www.mycal.net/#website"},
-            "mainEntity": {"@id": f"{CANONICAL_BASE_URL}#{term['slug']}"},
+            "mainEntity": {"@id": canonical_term_url(term["slug"])},
             "author": {"@id": "https://blog.mycal.net/about/#mycal"},
             "publisher": {"@id": "https://blog.mycal.net/#publisher"},
             "inLanguage": "en-US",

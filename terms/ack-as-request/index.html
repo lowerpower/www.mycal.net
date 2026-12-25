@@ -117,7 +117,7 @@
         "@id": "https://www.mycal.net/#website"
       },
       "mainEntity": {
-        "@id": "https://www.mycal.net/terms/#ack-as-request"
+        "@id": "https://www.mycal.net/terms/ack-as-request/"
       },
       "author": {
         "@id": "https://blog.mycal.net/about/#mycal"
@@ -130,12 +130,12 @@
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://www.mycal.net/terms/#ack-as-request",
+      "@id": "https://www.mycal.net/terms/ack-as-request/",
       "name": "ACK-as-Request",
       "termCode": "ack-as-request",
       "description": "The semantic inversion at the core of Stateless TCP: treating the TCP acknowledgement not as a control signal confirming receipt, but as the request itself. An incoming ACK with a given sequence number implicitly requests the next block of data, allowing the server to respond without maintaining any record of where the client \"is\" in the stream.",
       "inDefinedTermSet": {
-        "@id": "https://www.mycal.net/terms/#termset"
+        "@id": "https://www.mycal.net/terms/#mycal-concepts"
       },
       "url": "https://www.mycal.net/terms/ack-as-request/",
       "creator": {
@@ -153,13 +153,13 @@
       },
       "related": [
         {
-          "@id": "https://www.mycal.net/terms/#stateless-tcp"
+          "@id": "https://www.mycal.net/terms/stateless-tcp/"
         },
         {
-          "@id": "https://www.mycal.net/terms/#stateless-tcp-server"
+          "@id": "https://www.mycal.net/terms/stateless-tcp-server/"
         },
         {
-          "@id": "https://www.mycal.net/terms/#sequence-as-offset"
+          "@id": "https://www.mycal.net/terms/sequence-as-offset/"
         }
       ],
       "temporalCoverage": "1995/1996"

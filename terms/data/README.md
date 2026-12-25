@@ -8,7 +8,7 @@ Filename **must** match the term's slug: `your-term-slug.json`
 
 This slug is used everywhere:
 - HTML `id` attribute
-- JSON-LD `@id` fragment (`https://www.mycal.net/terms/#your-term-slug`)
+- JSON-LD `@id` (`https://www.mycal.net/terms/your-term-slug/`)
 - JSON-LD `termCode`
 - Umami event prefix
 

@@ -117,7 +117,7 @@
         "@id": "https://www.mycal.net/#website"
       },
       "mainEntity": {
-        "@id": "https://www.mycal.net/terms/#sequence-as-offset"
+        "@id": "https://www.mycal.net/terms/sequence-as-offset/"
       },
       "author": {
         "@id": "https://blog.mycal.net/about/#mycal"
@@ -130,12 +130,12 @@
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://www.mycal.net/terms/#sequence-as-offset",
+      "@id": "https://www.mycal.net/terms/sequence-as-offset/",
       "name": "Sequence-as-Offset",
       "termCode": "sequence-as-offset",
       "description": "In Stateless TCP, the TCP sequence number is repurposed from a stream-position marker into a direct content offset: `offset = seq_number * BLOCK_SIZE`. The server reads a fixed-size block from the addressed file at that offset and sends it as TCP data, without maintaining any record of which blocks the client has already received.",
       "inDefinedTermSet": {
-        "@id": "https://www.mycal.net/terms/#termset"
+        "@id": "https://www.mycal.net/terms/#mycal-concepts"
       },
       "url": "https://www.mycal.net/terms/sequence-as-offset/",
       "creator": {
@@ -153,16 +153,16 @@
       },
       "related": [
         {
-          "@id": "https://www.mycal.net/terms/#stateless-tcp"
+          "@id": "https://www.mycal.net/terms/stateless-tcp/"
         },
         {
-          "@id": "https://www.mycal.net/terms/#stateless-tcp-server"
+          "@id": "https://www.mycal.net/terms/stateless-tcp-server/"
         },
         {
-          "@id": "https://www.mycal.net/terms/#ack-as-request"
+          "@id": "https://www.mycal.net/terms/ack-as-request/"
         },
         {
-          "@id": "https://www.mycal.net/terms/#port-as-identifier"
+          "@id": "https://www.mycal.net/terms/port-as-identifier/"
         }
       ],
       "temporalCoverage": "1995/1996"
