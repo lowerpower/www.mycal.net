@@ -3137,6 +3137,26 @@
     "canonicalUrl": "https://www.mycal.net/terms/substrate-determinism/"
   },
   {
+    "slug": "substrate-independent-right-to-learn",
+    "name": "Substrate-Independent Right to Learn",
+    "date": "December 2026",
+    "description": "The right to acquire knowledge should not depend upon the material from which the intelligence acquiring it is constructed.",
+    "links": [
+      {
+        "url": "https://blog.mycal.net/who-gave-you-permission-to-learn/",
+        "label": "Who Gave You Permission to Learn?"
+      }
+    ],
+    "sameAs": [],
+    "aliases": [],
+    "related": [
+      "substrate-war",
+      "anchor-id"
+    ],
+    "termId": "urn:uuid:56754d12-5181-46dc-99c5-56b3d65c593c",
+    "canonicalUrl": "https://www.mycal.net/terms/substrate-independent-right-to-learn/"
+  },
+  {
     "slug": "substrate-parallel-routing",
     "name": "Substrate-Parallel Routing",
     "date": "2025",
