@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mycal.net/terms/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.mycal.net/terms/accountable-velocity/</loc>
@@ -175,6 +175,10 @@
   <url>
     <loc>https://www.mycal.net/terms/cost-of-ascent/</loc>
     <lastmod>2026-04-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mycal.net/terms/creation-as-consumption/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.mycal.net/terms/creative-abundance-without-curation/</loc>

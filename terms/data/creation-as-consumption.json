@@ -1,0 +1,17 @@
+{
+  "name": "Creation as Consumption",
+  "date": "December 2026",
+  "description": "The proposed economic transition in which individuals satisfy some of their demand for entertainment by participating in the production of creative works. Time and money previously devoted to purchasing finished material may migrate toward the tools, computational resources and experiences involved in making it.",
+  "links": [
+    {
+      "url": "https://blog.mycal.net/the-golden-age-of-creation/",
+      "label": "The Golden Age of Creation"
+    }
+  ],
+  "related": [
+    "creative-abundance-without-curation",
+    "taste-economy",
+    "substrate-war"
+  ],
+  "termId": "urn:uuid:8a2167fd-8e1d-4ed7-b061-d0d26788336e"
+}
