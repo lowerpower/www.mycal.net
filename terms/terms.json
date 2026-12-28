@@ -2023,6 +2023,25 @@
     "temporalCoverage": "1996/2001"
   },
   {
+    "slug": "liquid-work",
+    "name": "Liquid Work",
+    "date": "December 2026",
+    "description": "Work becomes liquid when the cost and complexity of moving it between competing computational environments become sufficiently low that the choice of where to perform it becomes an ongoing economic decision.",
+    "links": [
+      {
+        "url": "https://blog.mycal.net/the-walking-dead-of-saas/",
+        "label": "The Walking Dead of SaaS"
+      }
+    ],
+    "sameAs": [],
+    "aliases": [],
+    "related": [
+      "substrate-war"
+    ],
+    "termId": "urn:uuid:a5a4a19b-fbab-43ae-a4ff-4ed6da7575ce",
+    "canonicalUrl": "https://www.mycal.net/terms/liquid-work/"
+  },
+  {
     "slug": "load-bearing-language",
     "name": "Load-Bearing Language",
     "date": "2026",

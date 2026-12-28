@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mycal.net/terms/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.mycal.net/terms/accountable-velocity/</loc>
@@ -351,6 +351,10 @@
   <url>
     <loc>https://www.mycal.net/terms/limited-state-tcp-1996/</loc>
     <lastmod>2026-05-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mycal.net/terms/liquid-work/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.mycal.net/terms/load-bearing-language/</loc>
