@@ -706,6 +706,30 @@
     "canonicalUrl": "https://www.mycal.net/terms/cognitive-power/"
   },
   {
+    "slug": "cognitive-sovereignty",
+    "name": "Cognitive Sovereignty",
+    "date": "January 2027",
+    "description": "The ability to retain control of the knowledge, experience and accumulated understanding that makes an artificial intelligence useful to me, independent of whoever supplies the intelligence.",
+    "links": [
+      {
+        "url": "https://blog.mycal.net/i-want-to-own-the-intelligence-that-knows-me/",
+        "label": "I Want to Own the Intelligence That Knows Me"
+      },
+      {
+        "url": "https://blog.mycal.net/tag/cognitive-sovereignty/",
+        "label": "The Cognitive Sovereignty series"
+      }
+    ],
+    "sameAs": [],
+    "aliases": [],
+    "related": [
+      "liquid-work",
+      "substrate-war"
+    ],
+    "termId": "urn:uuid:1e11b5f7-6f44-427f-ac0d-8bad4d9af352",
+    "canonicalUrl": "https://www.mycal.net/terms/cognitive-sovereignty/"
+  },
+  {
     "slug": "cognitive-substrate",
     "name": "Cognitive Substrate",
     "date": "2025",
