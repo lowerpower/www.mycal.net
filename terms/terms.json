@@ -2598,6 +2598,49 @@
     "canonicalUrl": "https://www.mycal.net/terms/primary-node-of-inference/"
   },
   {
+    "slug": "process-distillation",
+    "name": "Process Distillation",
+    "date": "December 31, 2026",
+    "description": "The use of advanced artificial intelligence to capture accumulated expertise in software, specialized tools, tests, documentation and operating procedures, progressively reducing the intelligence required to perform a task while preserving the resulting capability independently of continued access to the intelligence that created it. The resulting process may be operated by a smaller intelligence, a human operator or conventional software requiring no artificial intelligence at all. The term formalizes an earlier practice of building repeatable pipelines with AI. Process distillation converts rented intelligence into owned productive capacity.",
+    "links": [
+      {
+        "url": "https://blog.mycal.net/2026-the-last-normal-year/",
+        "label": "2026: The Last Normal Year"
+      },
+      {
+        "url": "https://blog.mycal.net/sparks-to-steel-ai-music-album-in-90-days/",
+        "label": "From Sparks to Steel (2025)"
+      },
+      {
+        "url": "https://x.com/mycal_1/status/2103991198553973188",
+        "label": "X post: pipeline with noBGP and local GPU (Sep 26, 2026)"
+      },
+      {
+        "url": "https://x.com/mycal_1/status/2132960970633027617",
+        "label": "X post: distilling into a local pipeline (Dec 15, 2026)"
+      },
+      {
+        "url": "https://blog.mycal.net/i-was-just-trying-to-fix-a-damn-snare-drum/",
+        "label": "I Was Just Trying to Fix a Damn Snare Drum"
+      },
+      {
+        "url": "https://blog.mycal.net/the-walking-dead-of-saas/",
+        "label": "The Walking Dead of SaaS"
+      }
+    ],
+    "sameAs": [],
+    "aliases": [
+      "distilling-the-process"
+    ],
+    "related": [
+      "cognitive-sovereignty",
+      "substrate-war"
+    ],
+    "termId": "urn:uuid:a1a8e133-763a-4bb0-98a1-92a42d374d2a",
+    "canonicalUrl": "https://www.mycal.net/terms/process-distillation/",
+    "dateISO": "2026-12-31"
+  },
+  {
     "slug": "proof-of-continuity",
     "name": "Proof of Continuity",
     "date": "2025",
